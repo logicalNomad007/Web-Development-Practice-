@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Media Query</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <style>
+            body {
+                background-color: azure;
+            }
+            div {
+                background-color: cornflowerblue;
+            }
+            h1 {
+                color: red;
+            }
+            p {
+                color: aliceblue;
+            }
+            @media screen and (max-width: 300px) {
+                body {
+                    font-size: 14px;
+                    background-color: black;
+                }
+            }
+            @media screen and (min-width: 301px) and (max-width:425px) {
+                body {
+                    font-size: 20px;
+                    background-color: yellowgreen;
+                }
+            }
+            @media screen and (min-width: 426px) {
+                body {
+                    font-size: 30px;
+                    background-color: aquamarine;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Media Query Example</h1>
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Ipsum qui laudantium, ipsa minima molestiae culpa vel similique ipsam assumenda repellat et rem suscipit neque mollitia maiores veritatis atque? Voluptate at ipsa dolore eos nostrum laborum impedit eius assumenda vitae. Odit libero iste placeat omnis maiores dicta unde illum assumenda dolor?</p> <br>
+            <p>These texts are resposive on different screen sizes.</p>
+        </div>
+    </body>
+</html>

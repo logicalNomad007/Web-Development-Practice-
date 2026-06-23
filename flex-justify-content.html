@@ -1,0 +1,88 @@
+<html>
+    <head>
+        <title>Justify Content</title>
+        <style>
+             body {
+                background-color: black;
+                color: rgb(0, 255, 191);
+                text-align: center;
+                padding: 1em; margin: 0;
+            }
+            .section {
+                border: 1px solid rgb(32, 32, 32); border-radius: 5px;
+                background-color: rgb(20, 20, 20); margin: 1em;
+            }
+            .flex {
+                border: 1px dashed rgb(70, 70, 70);
+                background-color: rgb(50, 50, 50);
+                display: flex; gap: 1em;
+                min-height: 100px; padding: 1em;
+            }
+            .box {
+                border-radius: 5px;
+                background-color: rgb(86, 225, 86);
+                min-width: 80px; color: white;
+                padding: 1em;
+            }
+            #end {
+                justify-content: flex-end;
+            }
+            #center {
+                justify-content: center;
+            }
+            #between {
+                justify-content: space-between;
+            }
+            #around {
+                justify-content: space-around;
+            }
+            #evenly {
+                justify-content: space-evenly;
+            }
+        </style>
+    </head>
+    <body>
+         <section class="section">
+            <h1>Default justify-content: flex-start</h1>
+            <div class="flex">
+                <div class="box">start</div>
+                <div class="box">start</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>justify-content: flex-end</h1>
+            <div class="flex" id="end">
+                <div class="box">end</div>
+                <div class="box">end</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>justify-content: center</h1>
+            <div class="flex" id="center">
+                <div class="box">center</div>
+                <div class="box">center</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>justify-content: space-between</h1>
+            <div class="flex" id="between">
+                <div class="box">space</div>
+                <div class="box">between</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>justify-content: space-around</h1>
+            <div class="flex" id="around">
+                <div class="box">space</div>
+                <div class="box">around</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>justify-content: space-evenly</h1>
+            <div class="flex" id="evenly">
+                <div class="box">space</div>
+                <div class="box">evenly</div>
+            </div>
+        </section>
+    </body>
+</html>

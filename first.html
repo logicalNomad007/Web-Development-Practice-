@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form</title>
+    </head>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #5e0a74d4;
+            color: #bebe13e3
+        }
+        form {
+            background-color: #1c1b1b;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(147, 201, 38, 0.956);    
+        }
+        label {
+            display: inline-block;
+            width: 150px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+        input, select , button{
+            padding: 5px;
+            margin-bottom: 10px;
+            background-color: #bebe13e3;
+        }
+        h1 {
+            text-align: center;
+        }
+    </style>
+    <body>
+        <h1>Student Information</h1>
+        <form id="studentForm" action="success.html" method="post">
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your full name"><br><br>
+            <label for="enrol">Enrollment Number:</label>
+            <input type="number" id="enrol" name="enrol" placeholder="Enter your enrollment number"><br><br>
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+                <option value="bca">BCA</option>
+                <option value="mca">MCA</option>
+                <option value="phd">PhD</option>
+            </select><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email" required><br><br>
+            <label for="contact">Contact Number:</label>
+            <input type="tel" id="contact" name="contact" pattern="[0-9]{10}" placeholder="Enter your contact number" required><br><br>
+            <label for="fav">Favorite Subject:</label>
+            <input type="radio" id="c++" name="fav" value="c++">
+            <label for="c++">C++</label>
+            <input type="radio" id="java" name="fav" value="java">
+            <label for="java">Java</label>
+            <input type="radio" id="python" name="fav" value="python">
+            <label for="python">Python</label><br><br>
+            <label for="games">Games you like:</label>
+            <input type="checkbox" id="cricket" name="games" value="cricket">
+            <label for="cricket">Cricket</label>
+            <input type="checkbox" id="football" name="games" value="football">
+            <label for="football">Football</label>
+            <input type="checkbox" id="chess" name="games" value="chess">
+            <label for="chess">Chess</label>
+            <input type="checkbox" id="table-tennis" name="games" value="table-tennis">
+            <label for="table-tennis">Table Tennis</label><br><br>
+            <label for="comment">Any Comments:</label><br>
+            <textarea id="comment" name="comment" rows="4" cols="50" placeholder="Enter your comments here..."></textarea>
+            <br><br>
+            <input type="reset" value="Clear Form">
+            <button type="submit" onClick="return confirm('Are you sure?')">Register</button>
+        </form>
+    </body>
+</html>

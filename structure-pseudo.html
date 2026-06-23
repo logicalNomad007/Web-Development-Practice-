@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>Pseudo Classes</title>
+    </head>
+    <style>
+        li:first-child {
+            background-color: aqua;
+        }
+        li:last-child {
+            background-color: blueviolet;
+        }
+        li:nth-child(3) {
+            background-color: brown;
+        }
+        li:nth-last-child(4) {
+            background-color: bisque;
+        }
+        h1:only-of-type {
+            background-color: yellowgreen;
+        }
+        p:first-of-type {
+            background-color: aquamarine;
+        }
+        p:last-of-type {
+            background-color: blue;
+        }
+        h1:first-child {
+
+        }
+        span:empty {
+            background: red;
+            min-width: 70px;
+            min-height: 30px;
+            display: inline-block;
+        }
+        p:nth-of-type(2) {
+            background: yellow;
+        }
+        p:nth-last-of-type(2) {
+            background-color: cadetblue;
+        }
+        h1:only-child {
+            background-color: chocolate;
+        }
+    </style>
+    <body>
+        <h1>Structural Pseudo Examples</h1>
+        <div>
+            <span>empty</span>
+            <span></span>
+            <h1>first h1</h1>
+            <p>first p</p>
+            <h1>second h1</h1>
+            <h2>first h2</h2>
+            <p>second p</p>
+            <h5>first h5</h5>
+            <p>third p</p>
+            <h1>third h1</h1>
+            <p>fourth p</p>
+        </div>
+        <ul>
+            <li>first</li>
+            <li>second</li>
+            <li>third</li>
+            <li>second last</li>
+            <li>last</li>
+        </ul>
+        <div>
+            <h1>only h1 in div</h1>
+        </div>
+    </body>
+</html>

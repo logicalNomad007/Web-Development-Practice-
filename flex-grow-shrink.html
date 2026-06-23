@@ -1,0 +1,98 @@
+<html>
+    <head>
+        <title>Grow and Shrink Property</title>
+        <style>
+            body {
+                background-color: black;
+                color: rgb(0, 255, 191);
+                text-align: center;
+                padding: 1em; margin: 0;
+            }
+            .section {
+                border: 1px solid rgb(32, 32, 32); border-radius: 5px;
+                background-color: rgb(20, 20, 20); margin: 1em auto;
+            }
+            .flex {
+                border: 1px dashed rgb(70, 70, 70);
+                background-color: rgb(50, 50, 50);
+                display: flex; gap: 1em;
+                min-height: 100px; padding: 1em;
+            }
+            .box {
+                border-radius: 5px;
+                background-color: rgb(86, 225, 86);
+                min-width: 80px; color: white;
+                padding: 1em;
+            }
+            #one {
+                flex-grow: 0;
+            }
+            #two {
+                flex-grow: 1;
+            }
+            #three {
+                flex-grow: 2;
+            }
+            #small {
+                width: 50%;
+            }
+            #a {
+                width: 300px; flex-shrink: 1;
+            }
+            #b {
+                width: 300px; flex-shrink: 2;
+            }
+            #c {
+                width: 300px; flex-shrink: 3;
+            }
+            #i {
+                flex-basis: 80px; flex-grow: 1;
+            }
+            #j {
+                flex-basis: 150px; flex-grow: 2;
+            }
+            #k {
+                flex-basis: auto; flex-grow: 3;
+            }
+            #x {
+                flex: 1 1 100px;
+            }
+            #y {
+                flex: 2 0 200px;
+            }
+        </style>
+    </head>
+    <body>
+        <section class="section">
+            <h1>Flex Grow:</h1>
+            <div class="flex">
+                <div class="box" id="one">zero</div>
+                <div class="box" id="two">one</div>
+                <div class="box" id="three">two</div>
+            </div>
+        </section>
+         <section class="section" id="small">
+            <h1>Flex Shrink:</h1>
+            <div class="flex">
+                <div class="box" id="a">one</div>
+                <div class="box" id="b">two</div>
+                <div class="box" id="c">three</div>
+            </div>
+        </section>
+         <section class="section" id="small">
+            <h1>Flex Basis:</h1>
+            <div class="flex">
+                <div class="box" id="i">80px grow:1</div>
+                <div class="box" id="j">150px grow:2</div>
+                <div class="box" id="k">fits to content</div>
+            </div>
+        </section>
+         <section class="section" id="small">
+            <h1>Flex: grow shrink basis</h1>
+            <div class="flex">
+                <div class="box" id="x">1 1 100px</div>
+                <div class="box" id="y">2 0 200px</div>
+            </div>
+        </section>
+    </body>
+</html>

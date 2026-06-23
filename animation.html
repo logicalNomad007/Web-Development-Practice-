@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>Animation Property</title>
+        <style>
+            div {
+                width: 80px; height: 80px;
+                margin: 30px;
+                border: 1px; border-radius: 50%;
+            }
+            @keyframes change-color {
+                0% {background-color: blue;}
+                50% {background-color: red; width: 100px; height: 100px;}
+                100% {background-color: green;}
+            }
+            @keyframes move {
+                to {transform: translateX(1000px);}
+            }
+            #one {
+                animation-name: move, change-color;
+                animation-duration: 3s; animation-timing-function: ease-in-out;
+                animation-delay: 1s; animation-iteration-count: 2;
+                animation-direction: alternate-reverse; animation-fill-mode: forwards;
+            }
+            #two {
+                animation-name: move, change-color;
+                animation-duration: 3s; animation-timing-function: ease;
+                animation-delay: 1s; animation-iteration-count: infinite;
+                animation-direction: alternate; 
+            }
+             #three {
+                animation: change-color 3s ease-in-out infinite, move 3s steps(10,end) infinite;
+                animation-delay: 1s; animation-direction: reverse; 
+            }
+            #two:hover {animation-play-state: paused;}
+        </style>
+    </head>
+    <body>
+        <div id="one"></div>
+        <div id="two"></div>
+        <div id="three"></div>
+    </body>
+</html>

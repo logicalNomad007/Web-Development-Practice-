@@ -1,0 +1,67 @@
+<html>
+    <head>
+        <title>Rotate 3D</title>
+        <style>
+            body {
+                background-color: black;
+            }
+            div {
+                border: 2px solid white;
+                width: 200px; height: 200px;
+                text-align: center;
+                background-color: rgba(142, 0, 142, 0.5);
+                position: absolute; font-size: larger;
+            }
+            .cube {
+                border: 2px; margin: 50px auto;
+                position: relative;
+                transform-style: preserve-3d;
+                perspective: 1000px;
+            }
+            .front {
+                transform: translateZ(100px);
+            }
+            .back {
+                transform: rotateX(180deg) translateZ(100px) ;
+            }
+            .left {
+                transform: rotateY(-90deg) translateZ(100px);
+            }
+            .right {
+                transform: rotateY(90deg) translateZ(100px) ;
+            }
+            .top {
+                transform: rotateX(90deg) translateZ(100px);
+            }
+            .bottom {
+                transform: rotateX(-90deg) translateZ(100px) ;
+            }
+            #one:hover {
+                transform: rotateX(100deg) scale(1.5);
+                transition: 2s ease;
+            }
+            #two:hover {
+                transform: rotateY(100deg) scale(1.5);
+                transition: 5s ease;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="cube" id="one">
+            <div class="front">Front</div>
+            <div class="back">Back</div>
+            <div class="left">Left</div>
+            <div class="right">Right</div>
+            <div class="top">Top</div>
+            <div class="bottom">Bottom</div>
+        </div>
+        <div class="cube" id="two">
+            <div class="front">Front</div>
+            <div class="back">Back</div>
+            <div class="left">Left</div>
+            <div class="right">Right</div>
+            <div class="top">Top</div>
+            <div class="bottom">Bottom</div>
+        </div>
+    </body>
+</html>

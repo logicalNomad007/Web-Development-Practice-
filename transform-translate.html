@@ -1,0 +1,38 @@
+<html>
+    <head>
+        <title>Transform Property</title>
+        <style>
+            div {
+                width: 80px; height: 80px;
+                background-color: red;
+                margin: 10px;
+                border: 1px solid black;
+            }
+            #one:hover {
+                transform: translateX(50px);
+                transition-property: transform; transition-duration: 2s;
+                transition-timing-function: ease;
+            }
+            #two:hover {
+                transform: translateY(50px);
+                transition-property: all; transition-duration: 2s;
+                transition-timing-function: ease-in;
+            }
+            #three:hover {
+                transform: translate(50px,50px);
+                transition-duration: 2s;
+                transition-timing-function: ease-out; transition-delay: 1s;
+            }
+            #four:hover {
+                transform: rotate(45deg);
+                transition: 2s ease-in-out; transition-delay: 20ms;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="one">translateX</div>
+        <div id="two">translateY</div>
+        <div id="three">translate</div>
+        <div id="four">rotate</div>
+    </body>
+</html>

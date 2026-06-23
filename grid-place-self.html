@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>Align Self</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: 40%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(179, 255, 189);
+                grid-template: repeat(4,auto);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35); padding: 5px;
+            }
+            #start {
+                place-self: start center;
+            }
+            #end {
+                place-self: end start;
+            }
+            #center {
+                place-self: center end;
+            }
+            #stretch {
+                place-self: stretch;
+            }
+        </style>
+    </head>
+    <body>
+         <h1>Using place-self:</h1>
+        <div class="grid">
+            <div class="container" id="start">This is Start Center</div>
+            <div class="container" id="center">This is Center End</div>
+            <div class="container" id="end">This is End Start</div>
+            <div class="container" id="stretch">This is Default</div>
+        </div>
+    </body>
+</html>

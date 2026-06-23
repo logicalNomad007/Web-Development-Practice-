@@ -1,0 +1,27 @@
+<html>
+    <head>
+        <title>CSS Variables</title>
+        <style>
+            :root {
+                --primary: red;
+                --secondary: blue;
+                --background: black;
+            }
+            body {
+                background-color: var(--background);
+            }
+            h1 {
+                color: var(--primary);
+            }
+            p {
+                color: var(--secondary);
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <h1>Variables Example</h1>
+            <p>variables are used to create custom named values that can be used to give values for css properties.</p>
+        </div>
+    </body>
+</html>

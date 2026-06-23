@@ -1,0 +1,52 @@
+<html>
+    <head>
+        <title>Descendent Selector</title>
+        <style>
+            * {
+                font-family: Arial, sans-serif;
+                background-color: black;
+            }
+            h1 {
+                color: rgb(255, 0, 0);
+            }
+            p {
+                color: rgb(0, 255, 255);
+            }
+            div h1 {
+                color: rgb(0, 255, 0);
+            }
+             div p {
+                color: rgb(0, 0, 255);
+                font-weight: bold;
+            }
+            div div h1 {
+                background-color: rgb(255, 0, 255);
+            }
+            div div p {
+                background-color: rgb(0, 255, 255);
+            }
+            .first-div > h1 {
+                text-decoration: underline;
+            }
+            .first-div > p {
+                text-decoration: underline;
+                font-style: italic;
+            }
+             div > div > h1 {
+                text-decoration: line-through;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>This is a heading</h1>
+        <p>This is a paragraph.</p>
+        <div class="first-div">
+            <h1>This is a heading inside first div</h1>
+            <p>This is a paragraph inside first div.</p>
+            <div>
+                <h1>This is a heading inside second div</h1>
+                <p>This is a paragraph inside second div.</p>
+            </div>
+        </div>
+    </body>
+</html>

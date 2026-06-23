@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title>CSS Display</title>
+        <style>
+            div {
+                border: 2px solid;
+            }
+            p {
+                display: inline;
+            }
+            span {
+                display: block;
+            }
+            .table {
+                display: table;
+                width: 200px;
+                height: 200px;
+                padding: 5px;
+            }
+            .row {
+                display: table-row;
+            }
+            .col {
+                display: table-cell;
+            }
+        </style>
+    </head>
+    <body>
+        <div>
+            <p>This is paragraph 1.</p>
+            <p>this is paragraph 2.</p>
+            <span>This is span 1.</span>
+            <span>This is span 2.</span>
+        </div>
+        <div class="table">
+            <div class="row">
+                <div class="col">row 1 col 1</div>
+                <div class="col">row 1 col 2</div>
+                <div class="col">row 1 col 3</div>
+            </div>
+            <div class="row">
+                <div class="col">row 2 col 1</div>
+                <div class="col">row 2 col 2</div>
+                <div class="col">row 2 col 3</div>
+            </div>
+        </div>
+    </body>
+</html>

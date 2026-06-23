@@ -1,0 +1,114 @@
+<html>
+    <head>
+        <title>Grid Display</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; gap: 10px;
+                padding: 10px;
+                width: 45%; height: 25%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(254, 182, 182);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(171, 255, 171);
+            }
+            #one {
+                grid-template-columns: 50px 100px 250px 150px;
+            }
+            #two {
+                grid-template-columns: 20% 30% 20%;
+            }
+            #three {
+                grid-template-columns: 1fr 2fr 3fr 1fr;
+            }
+            #four {
+                grid-template-columns: repeat(3, auto);
+            }
+            #five {
+                font-size: 1.5em;
+                grid-template-columns: 5em 5em 5rem 12rem;
+            }
+            #six {
+                grid-template-columns: min-content max-content minmax(100px,300px) fit-content(150px);
+            }
+            #seven {
+                grid-template-rows: auto 2fr 20% 2em min-content;
+            }
+            #eight {
+                grid-template: repeat(3,auto)/ 1fr 2fr;
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>CSS Grid Display</h1>
+        </header>
+        <h2>grid-template-columns</h2>
+        <div class="grid" id="one">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+         <div class="grid" id="two">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+         <div class="grid" id="three">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+         <div class="grid" id="four">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+        <div class="grid" id="five">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+        <div class="grid" id="six">
+            <div class="container">Lorem ipsum dolor sit.</div>
+            <div class="container">Lorem ipsum dolor sit.</div>
+            <div class="container">Lorem ipsum dolor sit.</div>
+            <div class="container">Lorem ipsum dolor sit amet.</div>
+             <div class="container">fifth</div>
+        </div>
+        <h2>grid-template-rows</h2>
+        <div class="grid" id="seven">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+        <h2>rows and columns</h2>
+        <div class="grid" id="eight">
+            <div class="container">first</div>
+            <div class="container">second</div>
+            <div class="container">third</div>
+            <div class="container">fourth</div>
+             <div class="container">fifth</div>
+        </div>
+    </body>
+</html>

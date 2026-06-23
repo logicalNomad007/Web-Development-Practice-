@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Place Content</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: 15%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(179, 255, 189);
+                grid-template: repeat(2,auto) / repeat(2,auto);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35); padding: 5px;
+            }
+            #start {
+                place-content: start end;
+            }
+            #end {
+                place-content: end center;
+            }
+            #center {
+                place-content: center;
+            }
+            #stretch {
+                place-content: stretch;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Using place-content: start end</h1>
+        <div class="grid" id="start">
+            <div class="container">This is Start and End</div>
+            <div class="container">This is Start and End</div>
+            <div class="container">This is Start and End</div>
+            <div class="container">This is Start and End</div>
+        </div>
+        <h1>Using place-content: end</h1>
+        <div class="grid" id="end">
+            <div class="container">This is End and Center</div>
+            <div class="container">This is End and Center</div>
+            <div class="container">This is End and Center</div>
+            <div class="container">This is End and Center</div>
+        </div>
+        <h1>Using place-content: center</h1>
+        <div class="grid" id="center">
+            <div class="container">This is Center and Center</div>
+            <div class="container">This is Center and Center</div>
+            <div class="container">This is Center and Center</div>
+            <div class="container">This is Center and Center</div>
+        </div>
+        <h1>Using place-content: stretch</h1>
+        <div class="grid" id="stretch">
+             <div class="container">This is Default</div>
+             <div class="container">This is Default</div>
+             <div class="container">This is Default</div>
+             <div class="container">This is Default</div>
+        </div>
+    </body>
+</html>

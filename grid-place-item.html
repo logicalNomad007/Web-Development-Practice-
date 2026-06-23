@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Place Items</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: 30%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(255, 121, 121);
+                grid-template-columns: repeat(2,1fr);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35);
+            }
+            #start {
+                place-items: start center;
+            }
+            #end {
+                place-items: end start;
+            }
+            #center {
+                place-items: center;
+            }
+            #stretch {
+                place-items: stretch;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Using Place-items: start center</h1>
+        <div class="grid" id="start">
+            <div class="container">This is Start Placed</div>
+            <div class="container">This is Start Placed</div>
+            <div class="container">This is Start Placed</div>
+            <div class="container">This is Start Placed</div>
+        </div>
+        <h1>Using Place-items: end start</h1>
+        <div class="grid" id="end">
+            <div class="container">This is End Placed</div>
+            <div class="container">This is End Placed</div>
+            <div class="container">This is End Placed</div>
+            <div class="container">This is End Placed</div>
+        </div>
+        <h1>Using Place-items: center</h1>
+        <div class="grid" id="center">
+            <div class="container">This is Center Placed</div>
+            <div class="container">This is Center Placed</div>
+            <div class="container">This is Center Placed</div>
+            <div class="container">This is Center Placed</div>
+        </div>
+        <h1>Using Place-items: stretch</h1>
+        <div class="grid" id="stretch">
+             <div class="container">This is Default Placement</div>
+             <div class="container">This is Default Placement</div>
+             <div class="container">This is Default Placement</div>
+             <div class="container">This is Default Placement</div>
+        </div>
+    </body>
+</html>

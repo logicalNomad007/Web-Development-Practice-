@@ -1,0 +1,88 @@
+<html>
+    <head>
+        <title>Align Content</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: 15%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(179, 255, 189);
+                grid-template: repeat(2,auto) / repeat(2,auto);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35); padding: 5px;
+            }
+            #start {
+                align-content: start;
+            }
+            #end {
+                align-content: end;
+            }
+            #center {
+                align-content: center;
+            }
+            #between {
+                align-content: space-between;
+            }
+            #around {
+                align-content: space-around;
+            }
+            #evenly {
+                align-content: space-evenly;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Using align-content: start</h1>
+        <div class="grid" id="start">
+            <div class="container">This is Start</div>
+            <div class="container">This is Start</div>
+            <div class="container">This is Start</div>
+            <div class="container">This is Start</div>
+        </div>
+        <h1>Using align-content: end</h1>
+        <div class="grid" id="end">
+            <div class="container">This is End</div>
+            <div class="container">This is End</div>
+            <div class="container">This is End</div>
+            <div class="container">This is End</div>
+        </div>
+        <h1>Using align-content: center</h1>
+        <div class="grid" id="center">
+            <div class="container">This is Center</div>
+            <div class="container">This is Center</div>
+            <div class="container">This is Center</div>
+            <div class="container">This is Center</div>
+        </div>
+        <h1>Using align-content: space-around</h1>
+        <div class="grid" id="around">
+             <div class="container">This is Space Around</div>
+             <div class="container">This is Space Around</div>
+             <div class="container">This is Space Around</div>
+             <div class="container">This is Space Around</div>
+        </div>
+         <h1>Using align-content: space-between</h1>
+        <div class="grid" id="between">
+             <div class="container">This is Space Between</div>
+             <div class="container">This is Space Between</div>
+             <div class="container">This is Space Between</div>
+             <div class="container">This is Space Between</div>
+        </div>
+         <h1>Using align-content: space-evenly</h1>
+        <div class="grid" id="evenly">
+             <div class="container">This is Space Evenly</div>
+             <div class="container">This is Space Evenly</div>
+             <div class="container">This is Space Evenly</div>
+             <div class="container">This is Space Evenly</div>
+        </div>
+    </body>
+</html>

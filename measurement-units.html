@@ -1,0 +1,48 @@
+<html>
+    <head>
+        <title>Units of Measurement in CSS</title>
+        <style>
+            #pt {
+                font-size: 20pt;
+            }
+            #px {
+                font-size: 20px;
+            }
+            div {
+                font-size: 20px;
+                border: 2px solid green;
+                width: 40ch;
+                height: 30ex;
+                text-align: center;
+                display: inline-block;
+            }
+            #em {
+                font-size: 1.5em;
+            }
+            #rem {
+                font-size: 1.5rem;
+            }
+            #view {
+                background-color: aquamarine;
+                width: 40vw;
+                height: 40vh;
+            }
+            #rel_v {
+                background-color: burlywood;
+                width: 40vmin;
+                height: 20vmax;
+            } 
+        </style>
+    </head>
+    <body>
+        <div>
+            <p id="pt">This line uses point unit.</p>
+            <p id="px">This line uses pixels unit.</p>
+        </div>
+        <div>
+            <p id="em">This line uses em unit.</p>
+            <p id="rem">This line uses rem unit.</p>
+        </div>
+        <div id="view"></div><div id="rel_v"></div>
+    </body>
+</html>

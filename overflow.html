@@ -1,0 +1,41 @@
+<html>
+    <head>
+        <title>Overflow Property</title>
+        <style>
+            div {
+                border: 2px solid;
+                width: 150px; height: 150px;
+                display: inline-flex;
+                margin: 10px;
+            }
+            p {
+                white-space: pre;
+            }
+            #one {
+                overflow: visible;
+            }
+            #two {
+                overflow: scroll;
+            }
+            #three {
+                overflow: auto;
+            }
+            #four {
+                overflow: hidden;
+            }
+            #five {
+                overflow-y: auto;
+                overflow-x: scroll;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="one">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis architecto rerum dignissimos ipsa nostrum iste quos, nisi amet nobis doloremque. Debitis rem facere laborum id commodi ratione asperiores dolore inventore.</div>
+        <div id="two">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Tenetur veniam dolorem cum? Ad, eius nesciunt tempore laborum quasi, ipsam officia blanditiis quod, rerum ducimus laboriosam!</div>
+        <div id="three">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Vel nisi voluptas earum quae mollitia unde nam, obcaecati asperiores assumenda illum veritatis dicta animi iure reiciendis.
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid quis inventore facere porro quo architecto sapiente, magnam consectetur odio ipsa.</p>
+        </div>
+        <div id="four">Lorem ipsum dolor sit amet consectetur adipisicing elit. Assumenda beatae aspernatur a atque provident cum non odio nesciunt quis, quisquam praesentium numquam animi modi architecto.</div>
+        <div id="five">Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nobis nisi, maxime iusto enim dicta nam eveniet deleniti. Facilis excepturi officia expedita libero cum vel et!</div>
+    </body>
+</html>

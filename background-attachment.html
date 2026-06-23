@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Background Attachment</title>
+        <style>
+            body {
+                background-color: black;
+                color: rgb(63, 202, 91);
+                font-size: 5em;
+            }
+            div {
+                width: 40%; height: 30%;
+                border: 1px solid rgb(18, 18, 18);
+                background-image: url("C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png");
+                overflow: auto; margin: 10px auto;
+                background-size: contain;
+            }
+            #local {
+                background-attachment: local;
+            }
+            #fixed {
+                background-attachment: fixed;
+            }
+            #scroll {
+                background-attachment: scroll;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="local">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum aperiam harum iste vel sapiente expedita deleniti quas animi. Error, ratione.</div>
+        <div id="fixed">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum aperiam harum iste vel sapiente expedita deleniti quas animi. Error, ratione.</div>
+        <div id="scroll">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rerum aperiam harum iste vel sapiente expedita deleniti quas animi. Error, ratione.</div>
+    </body>
+</html>

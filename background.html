@@ -1,0 +1,119 @@
+<html>
+    <head>
+        <title>Background Image</title>
+        <style>
+            div {
+                height: 500px;
+                width: 500px;
+                display: inline-block;
+                border: 2px solid;
+                margin: 10px;
+            }
+            #one {
+                background-image: none;
+            }
+            #two {
+                background-image: url("C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png");
+            }
+            #three {
+                background-image: linear-gradient(blue, white);
+            }
+            #four {
+                background-image: radial-gradient(blue, white);
+            }
+            #five {
+                background-image: repeating-linear-gradient(45deg, blue 0, white 20px);
+            }
+            #six {
+                background-image: repeating-radial-gradient(blue 0, white 20px);
+            }
+            #seven {
+                background-image: 
+                linear-gradient(rgba(0, 0, 255, 0.7), rgba(255, 255, 255, 0.7)), url("C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png");
+            }
+            #eight {
+                background-image:
+                url("C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png"),
+                linear-gradient(rgb(135, 135, 255), rgb(255, 255, 255));
+                background-repeat: no-repeat;
+            }
+            #nine {
+                background: url("C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png");
+                background-repeat: space;
+            }
+            #ten {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: round;
+            }
+            #eleven {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: repeat-x;
+            }
+            #twelve {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: repeat-y;
+            }
+            #thirteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-size: auto;
+            }
+            #forteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-size: cover;
+            }
+            #fifteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            #sixteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-size: 300px 300px;
+            }
+            #seventeen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-size: 40% 80%;
+            }
+            #eighteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-position: center;
+            }
+            #ninteen {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-position: top right;
+            }
+            #twenty {
+                background-image: url(C:/Users/arqam/OneDrive/Pictures/Screenshots/image.png);
+                background-repeat: no-repeat;
+                background-position: 80px 25%;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="one">no image</div>
+        <div id="two">image</div>
+        <div id="three">linear</div>
+        <div id="four">radial</div>
+        <div id="five">repeating linear</div>
+        <div id="six">repeating radial</div>
+        <div id="seven">gradient over image</div>
+        <div id="eight">image over gradient</div>
+        <div id="nine">repeat-space</div>
+        <div id="ten">repeat-round</div>
+        <div id="eleven">repeat-x</div>
+        <div id="twelve">repeat-y</div>
+        <div id="thirteen">size-auto</div>
+        <div id="forteen">size-cover</div>
+        <div id="fifteen">size-contain</div>
+        <div id="sixteen">custom size 1</div>
+        <div id="seventeen">custom size 2</div>
+        <div id="eighteen">position-center</div>
+        <div id="ninteen">position-right top</div>
+        <div id="twenty">custom position</div>
+    </body>
+</html>

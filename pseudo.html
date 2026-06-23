@@ -1,0 +1,72 @@
+<html>
+    <head>
+        <title>Pseudo-class and Pseudo-element</title>
+        <style>
+            h1,p {
+                color: brown;
+            }
+            h1:hover {
+                color: blue;
+            }
+            p:hover {
+                color: blueviolet;
+                font-style: italic;
+            }
+            h1::first-letter {
+                font-size: larger;
+            }
+            #active:active {
+                background-color: aqua;
+            }
+            #focus:focus {
+                background-color: blue;
+                color: red;
+            }
+            #two:focus-within {
+                border: 2px solid green;
+                border-radius: 8px;
+                box-shadow: 0 0 3px 3px rgb(113, 224, 49);
+            }
+            input[type="radio"]:checked + label {
+                color: greenyellow;
+                outline: 2px;
+                box-shadow:5px 5px;
+            }
+            input[type="button"]:enabled {
+                color: purple;
+                background-color: bisque;
+            }
+            input[type="button"]:disabled {
+                color: red;
+            }
+            a:link {
+                background-color:cadetblue;
+            }
+            a:visited {
+                background-color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>This is a heading</h1>
+        <p>This is a paragraph</p>
+        <div>
+             <input type="text" id="focus" placeholder="click to see">
+             <button id="active">click me</button>
+             <br><br>
+             <div id="two">
+                <label for="within">Write:</label>
+                <input type="text" id="within" placeholder="type here">
+             </div>
+             <label for="opt">Choose one</label>
+             <input type="radio" name="opt" id="a"><label for="a">first</label>
+             <input type="radio" name="opt" id="b"><label for="b">second</label>
+             <br><br>
+             <input type="button" value="on">
+             <input type="button" value="off" disabled>
+             <br>
+             <a href="#2">This is a link</a>
+             <a href="#1">second link</a>
+        </div>
+    </body>
+</html>

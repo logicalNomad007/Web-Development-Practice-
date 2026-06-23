@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>Border Property</title>
+        <style>
+            div {
+                height: 150px; width: 150px;
+                text-transform: capitalize;
+                background-color: rgb(255, 151, 151);
+                overflow: auto;
+            }
+            #one {
+                border: 15px inset rgb(84, 8, 8); border-radius: 20px;
+                outline: medium double red; outline-offset: 2px;
+                padding: 10px;
+                margin: 20px;
+                top: 100px; /*no effect*/
+            }
+            #two {
+                border-width: 15px; border-style: outset;
+                border-color: rgb(14, 14, 82); border-radius: 20px 40%;
+                outline: 2px dashed green; outline-offset: 3px;
+                padding: 20px 10px;
+                margin: 20px 40px;
+                position: relative;
+                bottom: 100px; left: 100px;
+            }
+            #three {
+                border-width: 10px 15px 18px 13px; border-style: dashed dotted groove double;
+                border-color: aqua violet antiquewhite aquamarine; border-radius: 8em 10% 80px;
+                outline: 5px dotted blue;
+                padding: 50px 30px 5px;
+                margin: 20px 80px 40px;
+                position: absolute;
+                top: 0px; right: 500px;
+            }
+            #four {
+                border: 10px ridge chartreuse; border-radius: 30% 30px 10em 10rem;
+                outline-width: thick; outline-style: groove;
+                outline-color: aquamarine; outline-offset: 4px;
+                padding-top: 20px; padding-right: 5px;
+                padding-bottom: 2px; padding-right: 40px;
+                margin-top: 50px; margin-right: 60px;
+                margin-bottom: 80px; margin-left: 100px;
+                position: fixed;
+                bottom: 0px; right: 10px;
+            }
+            #five {
+                border: 2px solid rgb(222, 79, 222);
+                width: 50px; height: 50px;
+                background-color: rgb(240, 171, 240);
+                position: sticky;
+                top: 0px; left: 30px;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="one">first</div>
+        <div id="two">second</div>
+        <div id="three">third</div>
+        <div id="four">fourth</div>
+        <div>this div has a sticky div inside.
+            <div id="five">fifth</div>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+                 Optio enim a consectetur rerum itaque illo pariatur inventore fugiat error magnam!</p>
+        </div>
+    </body>
+</html>

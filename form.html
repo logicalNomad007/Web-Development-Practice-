@@ -1,0 +1,79 @@
+<html>
+    <head>
+        <title>Form Elements</title>
+    </head>
+    <body>
+        <form>
+            <br><br>
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="first-name" placeholder="Enter your first name">
+            <br><br>
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="last-name" placeholder="Enter your last name">
+            <br><br>
+            <label for="experience">Years of Experience:</label>
+            <input type="number" id="experience" name="experience" min="1" max="30" value="5" step="0.5">
+            <br><br>
+            <label for="birthday">Date of Birth:</label>
+            <input type="date" id="birthday" name="birthday" min="1990-01-01" max="2005-12-31" value="2000-01-01">
+            <br><br>
+            <label for="birthweek">Week of Birth:</label>
+            <input type="week" id="birthweek" name="birthweek" min="1990-W01" max="2005-W52" value="2000-W01">
+            <br><br>
+            <label for="birthmonth">Month of Birth:</label>
+            <input type="month" id="birthmonth" name="birthmonth" min="1990-01" max="2005-12" value="2000-01">
+            <br><br>
+            <label for="course">Courses Completed:</label>
+            <select id="course" name="course" multiple size="3">
+                <option value="diploma">Diploma in Computer Applications</option>
+                <option value="bca">BCA</option>
+                <option value="mca">MCA</option>
+                <option value="phd">PhD</option>
+            </select>
+            <br><br>
+            <label for="fav">Favorite Subject:</label>
+            <input type="radio" id="c++" name="fav" value="c++">
+            <label for="c++">C++</label>
+            <input type="radio" id="java" name="fav" value="java">
+            <label for="java">Java</label>
+            <input type="radio" id="python" name="fav" value="python">
+            <label for="python">Python</label>
+            <br><br>
+            <label for="games">Games you like:</label>
+            <input type="checkbox" id="cricket" name="games" value="cricket">
+            <label for="cricket">Cricket</label>
+            <input type="checkbox" id="football" name="games" value="football">
+            <label for="football">Football</label>
+            <input type="checkbox" id="chess" name="games" value="chess">
+            <label for="chess">Chess</label>
+            <input type="checkbox" id="table-tennis" name="games" value="table-tennis">
+            <label for="table-tennis">Table Tennis</label>
+            <br><br>
+            <label for="place">Select or enter your location:</label>
+            <input list="places" id="place" name="place" placeholder="eg.Lucknow">
+            <datalist id="places">
+                <option value="Delhi">
+                <option value="Lucknow">
+                <option value="Kanpur">
+                <option value="Varanasi">
+                <option value="Agra">
+            </datalist>
+            <br><br>
+            <label for="favcolor">What is your favorite color?</label>
+            <input type="color" id="favcolor" name="favcolor" value="#ff0000"><br><br>
+            <label for="About">Tell us about yourself:</label><br>
+            <textarea id="About" name="About" rows="5" cols="50" placeholder="Enter a brief description about yourself">
+            </textarea>
+            <br><br>
+            <label for="photo">Upload your profile picture:</label>
+            <input type="file" id="photo" name="photo">
+            <br><br>
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="password" placeholder="Enter your password" required>
+            <br><br>
+            <input type="button" value="Click Me" onclick="alert('Button Clicked!')">
+            <input type="reset" value="Clear">
+            <input type="submit" value="Submit">
+        </form>
+    </body>
+</html>

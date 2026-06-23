@@ -1,0 +1,28 @@
+<html>
+    <head>
+        <title>logical pseudo classes</title>
+        <style>
+            h1:is(.h) {
+                background-color: aqua;
+            }
+            h1:not(.h) {
+                background-color: blueviolet;
+            }
+            p:where(div p) {
+                background-color: rgb(147, 147, 255);
+            }
+            div:has(h1) {
+                box-shadow: 0 0 5px 5px rgb(255, 135, 135);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>heading without any class</h1>
+        <h1 class="h">heading with class h</h1>
+        <h1 class="a">heading with class a</h1>
+        <div>
+            <h1>heading inside div</h1>
+            <p>paragraph inside div</p>
+        </div>
+    </body>
+</html>

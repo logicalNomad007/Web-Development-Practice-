@@ -1,0 +1,24 @@
+<html>
+    <head>
+        <title>Progress Tag</title>
+    </head>
+    <body>
+        <form>
+            <fieldset>
+                <legend><b>Personal Information</b></legend>
+                <p><b>Student Name:</b> Alice</p>
+                <p><b>Course:</b> Computer Science</p>
+            </fieldset>
+            <br><br>
+            <fieldset>
+                <legend><b>Course Status</b></legend>
+                <label for="courseProgress"><strong>Progress:</strong></label>
+                70% completed <progress id="courseProgress" value="70" max="100"></progress>
+                <br><br>
+                <label for="assignmentProgress"><strong>Assignment Completion:</strong></label>
+                <input type="range" id="assignmentProgress" name="assignmentProgress" min="0" max="1000" value="100" step="50">
+                <br><br>
+            </fieldset>
+        </form>
+    </body>
+</html>

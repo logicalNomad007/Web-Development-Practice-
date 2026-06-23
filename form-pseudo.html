@@ -1,0 +1,65 @@
+<html>
+    <head>
+        <title>Form Pseudo-classes</title>
+        <style>
+            input:valid {
+                background-color: rgb(142, 250, 142);
+            }
+            input:invalid {
+                background-color: rgb(255, 161, 161);
+            }
+            input:required {
+                box-shadow: 0 0 2px 2px red;
+            }
+            input:optional {
+                box-shadow: 0 0 2px 2px rgb(142, 248, 142);
+            }
+            input:in-range {
+                color: green;
+            }
+            input:out-of-range {
+                color: red;
+            }
+            input:default + label {
+                border: 2px;
+                box-shadow: 0 0 2px 2px purple;
+                background-color: rgb(138, 138, 255);
+            }
+            textarea:read-only {
+                background-color: rgb(255, 122, 122);
+            }
+            textarea:read-write {
+                background-color: rgb(147, 255, 255);
+            }
+            textarea:placeholder-shown {
+                box-shadow: 0 0 2px 2px rgb(253, 131, 131);
+            }
+        </style>
+    </head>
+    <body>
+        <h1>valid and invalid</h1>
+        <input type="email" id="email" name="email" placeholder="enter your email">
+        <br><br>
+        <input type="text" id="code" name="code" pattern="\d" placeholder="enter your code">
+        <br><br>
+        <h1>required and optional</h1>
+        <input type="text" placeholder="mandatory" required>
+        <br><br>
+        <input type="text" placeholder="optional">
+        <br><br>
+        <h1>in-range and out-of-range</h1>
+        <input type="number" min="15" max="40" placeholder="your age">
+        <br><br>
+        <input type="number" min="10" max="20">
+        <br><br>
+        <h1>default</h1>
+        <input type="radio" name="opt" id="first" checked><label for="first">first</label>
+        <input type="radio" name="opt" id="second"><label for="second">second</label>
+        <br><br>
+        <h1>read-only and read-write and placeholder-shown</h1>
+        <textarea placeholder="write here"></textarea>
+        <textarea placeholder="can't write" readonly></textarea>
+        <textarea></textarea>
+        <br><br>
+    </body>
+</html>

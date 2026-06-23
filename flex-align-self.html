@@ -1,0 +1,63 @@
+<html>
+    <head>
+        <title>Align Self</title>
+        <style>
+            body {
+                background-color: black;
+                color: rgb(0, 255, 191);
+                text-align: center;
+                padding: 1em; margin: 0;
+            }
+            .section {
+                border: 1px solid rgb(32, 32, 32); border-radius: 5px;
+                background-color: rgb(20, 20, 20); margin: 1em;
+            }
+            .flex {
+                border: 1px dashed rgb(70, 70, 70);
+                background-color: rgb(50, 50, 50);
+                display: flex; gap: 1em;
+                min-height: 150px; padding: 1em;
+            }
+            .box {
+                border-radius: 5px;
+                background-color: rgb(86, 225, 86);
+                min-width: 80px;
+                color: white; padding: 1em;
+            }
+            #auto {
+                align-self: auto;
+            }
+            #start {
+                align-self: start;
+                min-height: 40px;
+            }
+            #end {
+                align-self: end;
+                min-height: 40px;
+            }
+            #center {
+                align-self: center;
+                min-height: 40px;
+            }
+            #baseline {
+                align-self: baseline;
+            }
+            #stretch {
+                align-self: stretch;
+            }
+        </style>
+    </head>
+    <body>
+         <section class="section">
+            <h1>Align Self:</h1>
+            <div class="flex">
+                <div class="box" id="auto">auto</div>
+                <div class="box" id="start">start</div>
+                <div class="box" id="end">end</div>
+                <div class="box" id="center">center</div>
+                <div class="box" id="baseline">baseline</div>
+                <div class="box" id="stretch">stretch</div>
+            </div>
+        </section>
+    </body>
+</html>

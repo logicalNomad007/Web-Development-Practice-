@@ -1,0 +1,78 @@
+<html>
+    <head>
+        <title>Align Items</title>
+        <style>
+             body {
+                background-color: black;
+                color: rgb(0, 255, 191);
+                text-align: center;
+                padding: 1em; margin: 0;
+            }
+            .section {
+                border: 1px solid rgb(32, 32, 32); border-radius: 5px;
+                background-color: rgb(20, 20, 20); margin: 1em;
+            }
+            .flex {
+                border: 1px dashed rgb(70, 70, 70);
+                background-color: rgb(50, 50, 50);
+                display: flex; gap: 1em;
+                min-height: 100px; padding: 1em;
+            }
+            .box {
+                border-radius: 5px;
+                background-color: rgb(86, 225, 86);
+                min-width: 80px; color: white;
+                padding: 1em;
+            }
+            #start {
+                align-items: flex-start;
+            }
+            #end {
+                align-items: flex-end;
+            }
+            #center {
+                align-items: center;
+            }
+            #baseline {
+                align-items: baseline;
+            }
+        </style>
+    </head>
+    <body>
+         <section class="section">
+            <h1>Default align-item: stretch</h1>
+            <div class="flex">
+                <div class="box">stretch</div>
+                <div class="box">stretch</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>align-item: flex-start</h1>
+            <div class="flex" id="start">
+                <div class="box">start</div>
+                <div class="box">start</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>align-item: flex-end</h1>
+            <div class="flex" id="end">
+                <div class="box">end</div>
+                <div class="box">end</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>align-item: center</h1>
+            <div class="flex" id="center">
+                <div class="box">center</div>
+                <div class="box">center</div>
+            </div>
+        </section>
+        <section class="section">
+            <h1>align-item: baseline</h1>
+            <div class="flex" id="baseline">
+                <div class="box">baseline</div>
+                <div class="box">baseline</div>
+            </div>
+        </section>
+    </body>
+</html>

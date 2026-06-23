@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>Justify Self</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: auto;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(179, 255, 189);
+                grid-template: repeat(4,auto);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35); padding: 5px;
+            }
+            #start {
+                justify-self: start;
+            }
+            #end {
+                justify-self: end;
+            }
+            #center {
+                justify-self: center;
+            }
+            #stretch {
+                justify-self: stretch;
+            }
+        </style>
+    </head>
+    <body>
+         <h1>Using justify-self:</h1>
+        <div class="grid">
+            <div class="container" id="start">This is Start</div>
+            <div class="container" id="center">This is Center</div>
+            <div class="container" id="end">This is End</div>
+            <div class="container" id="stretch">This is Default</div>
+        </div>
+    </body>
+</html>

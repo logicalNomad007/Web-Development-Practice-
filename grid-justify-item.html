@@ -1,0 +1,68 @@
+<html>
+    <head>
+        <title>JUstify Items</title>
+        <style>
+            * {
+                text-align: center;
+                background-color: rgb(166, 255, 255);
+                color: blue;
+                
+            }
+            .grid {
+                display: grid; row-gap: 10px; column-gap: 5px;
+                padding: 10px;
+                width: 40%; height: 40%;
+                border: 1px solid red;
+                margin: 10px auto;
+                background-color: rgb(255, 121, 121);
+                grid-template-columns: repeat(2,1fr);
+            }
+            .container {
+                border: 1px solid rgb(1, 110, 1); border-radius: 5px;
+                background-color: rgb(35, 249, 35);
+            }
+            #left {
+                justify-items: start;
+            }
+            #right {
+                justify-items: end;
+            }
+            #center {
+                justify-items: center;
+            }
+            #stretch {
+                justify-items: stretch;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Using Justify-items: start / left</h1>
+        <div class="grid" id="left">
+            <div class="container">This is Left Aligned</div>
+            <div class="container">This is Left Aligned</div>
+            <div class="container">This is Left Aligned</div>
+            <div class="container">This is Left Aligned</div>
+        </div>
+        <h1>Using Justify-items: end / right</h1>
+        <div class="grid" id="right">
+            <div class="container">This is Right Aligned</div>
+            <div class="container">This is Right Aligned</div>
+            <div class="container">This is Right Aligned</div>
+            <div class="container">This is Right Aligned</div>
+        </div>
+        <h1>Using Justify-items: center</h1>
+        <div class="grid" id="center">
+            <div class="container">This is Center Aligned</div>
+            <div class="container">This is Center Aligned</div>
+            <div class="container">This is Center Aligned</div>
+            <div class="container">This is Center Aligned</div>
+        </div>
+        <h1>Using Justify-items: stretch</h1>
+        <div class="grid" id="stretch">
+             <div class="container">This is Default Alignment</div>
+             <div class="container">This is Default Alignment</div>
+             <div class="container">This is Default Alignment</div>
+             <div class="container">This is Default Alignment</div>
+        </div>
+    </body>
+</html>
